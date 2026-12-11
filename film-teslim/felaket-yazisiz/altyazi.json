@@ -1,0 +1,254 @@
+{
+ "not": "bölüm içi saniye; video yazısız, alt yazı DOM (EN tek kart bas..bas+sure+0.45; TR satır kartları)",
+ "bolumler": {
+  "acilis": [
+   {
+    "k": "F0",
+    "bas": 4.8,
+    "sure": 7.82,
+    "en": "After 2050 the weather changed without asking anyone.",
+    "tr": [
+     {
+      "metin": "2050'den sonra hava",
+      "bas": 4.7,
+      "son": 8.33
+     },
+     {
+      "metin": "kimseye sormadan değişti.",
+      "bas": 8.08,
+      "son": 13.07
+     }
+    ]
+   }
+  ],
+  "houston": [
+   {
+    "k": "F1",
+    "bas": 5.0,
+    "sure": 12.98,
+    "en": "The hurricanes came a little earlier every year. This year, no one went back to the houses on the shore.",
+    "tr": [
+     {
+      "metin": "Kasırgalar her yıl biraz daha erken geldi.",
+      "bas": 4.9,
+      "son": 12.05
+     },
+     {
+      "metin": "Bu yıl kıyıdaki evlere kimse dönmedi.",
+      "bas": 11.8,
+      "son": 18.43
+     }
+    ]
+   }
+  ],
+  "rotterdam": [
+   {
+    "k": "F2",
+    "bas": 5.0,
+    "sure": 9.05,
+    "en": "The dykes held for a hundred years. One night they didn't.",
+    "tr": [
+     {
+      "metin": "Setler yüz yıl dayandı.",
+      "bas": 4.9,
+      "son": 9.99
+     },
+     {
+      "metin": "Bir gece dayanamadı.",
+      "bas": 9.74,
+      "son": 14.5
+     }
+    ]
+   }
+  ],
+  "yokohama": [
+   {
+    "k": "F3",
+    "bas": 5.0,
+    "sure": 12.93,
+    "en": "For three days the typhoon held the harbour. No ship came in. No food came in.",
+    "tr": [
+     {
+      "metin": "Tayfun limanı üç gün bırakmadı.",
+      "bas": 4.9,
+      "son": 12.18
+     },
+     {
+      "metin": "Ne gemi girdi, ne yiyecek.",
+      "bas": 11.93,
+      "son": 18.38
+     }
+    ]
+   }
+  ],
+  "santos": [
+   {
+    "k": "F4",
+    "bas": 5.0,
+    "sure": 9.73,
+    "en": "The rain never stopped. In the end, the hillside came down onto the houses.",
+    "tr": [
+     {
+      "metin": "Yağmur hiç durmadı.",
+      "bas": 4.9,
+      "son": 8.64
+     },
+     {
+      "metin": "Sonunda yamaç evlerin üstüne indi.",
+      "bas": 8.39,
+      "son": 15.18
+     }
+    ]
+   }
+  ],
+  "lagos": [
+   {
+    "k": "F5",
+    "bas": 5.0,
+    "sure": 10.23,
+    "en": "Every month the sea took one more step. Now the market belongs to the sea.",
+    "tr": [
+     {
+      "metin": "Deniz her ay bir adım daha attı.",
+      "bas": 4.9,
+      "son": 10.89
+     },
+     {
+      "metin": "Pazar yeri artık denizin.",
+      "bas": 10.64,
+      "son": 15.68
+     }
+    ]
+   }
+  ],
+  "manama": [
+   {
+    "k": "F6",
+    "bas": 5.0,
+    "sure": 8.82,
+    "en": "The sand turned noon into night. No one went out into the streets.",
+    "tr": [
+     {
+      "metin": "Kum öğleyi geceye çevirdi.",
+      "bas": 4.9,
+      "son": 9.93
+     },
+     {
+      "metin": "Kimse sokağa çıkamadı.",
+      "bas": 9.68,
+      "son": 14.27
+     }
+    ]
+   }
+  ],
+  "mumbai": [
+   {
+    "k": "F7",
+    "bas": 5.0,
+    "sure": 12.78,
+    "en": "The monsoon came every year. This time it stayed. The rice rotted in the fields.",
+    "tr": [
+     {
+      "metin": "Muson her yıl gelirdi. Bu kez gitmedi.",
+      "bas": 4.9,
+      "son": 13.24
+     },
+     {
+      "metin": "Pirinç tarlada çürüdü.",
+      "bas": 12.99,
+      "son": 18.23
+     }
+    ]
+   }
+  ],
+  "sanghay": [
+   {
+    "k": "F8",
+    "bas": 5.0,
+    "sure": 11.0,
+    "en": "First the servers went quiet. Then the city went dark, floor by floor.",
+    "tr": [
+     {
+      "metin": "Önce sunucular sustu.",
+      "bas": 4.9,
+      "son": 9.86
+     },
+     {
+      "metin": "Sonra kent, kat kat karardı.",
+      "bas": 9.61,
+      "son": 16.45
+     }
+    ]
+   }
+  ],
+  "sidney": [
+   {
+    "k": "F9",
+    "bas": 4.0,
+    "sure": 12.74,
+    "en": "Each summer the forests caught fire a little earlier. Then there was no summer without smoke.",
+    "tr": [
+     {
+      "metin": "Ormanlar her yaz biraz daha erken tutuştu.",
+      "bas": 3.9,
+      "son": 11.9
+     },
+     {
+      "metin": "Sonra dumansız yaz kalmadı.",
+      "bas": 11.65,
+      "son": 17.19
+     }
+    ]
+   }
+  ],
+  "firlatma": [
+   {
+    "k": "K1",
+    "bas": 0.8,
+    "sure": 4.69,
+    "en": "Those who could buy a ticket left.",
+    "tr": [
+     {
+      "metin": "Bilet alabilen gitti.",
+      "bas": 0.7,
+      "son": 5.94
+     }
+    ]
+   }
+  ],
+  "kalanlar": [
+   {
+    "k": "K2",
+    "bas": 1.2,
+    "sure": 2.91,
+    "en": "The rest of us stayed.",
+    "tr": [
+     {
+      "metin": "Biz kaldık.",
+      "bas": 1.1,
+      "son": 4.56
+     }
+    ]
+   },
+   {
+    "k": "K2b",
+    "bas": 5.01,
+    "sure": 11.26,
+    "en": "We still set the table for the children. Some nights, there was nothing to put on it.",
+    "tr": [
+     {
+      "metin": "Çocuklar için sofrayı yine kurduk.",
+      "bas": 4.91,
+      "son": 10.71
+     },
+     {
+      "metin": "Bazı geceler koyacak bir şey yoktu.",
+      "bas": 10.46,
+      "son": 16.72
+     }
+    ]
+   }
+  ],
+  "epilog": []
+ }
+}
